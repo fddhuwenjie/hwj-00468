@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>编程之道</title>
+  <link href="https://code-tao.example.com" rel="alternate"/>
+  <link href="https://code-tao.example.com/feed.atom" rel="self"/>
+  <id>urn:uuid:feed-code-tao</id>
+  <updated>2026-06-15T08:00:00+08:00</updated>
+  <subtitle>深入编程语言、框架与最佳实践</subtitle>
+  <entry>
+    <title>Rust 2026 Edition正式发布：异步编程迎来革命性改进</title>
+    <link href="https://code-tao.example.com/rust-2026-edition" rel="alternate"/>
+    <id>urn:uuid:entry-001</id>
+    <updated>2026-06-15T08:00:00+08:00</updated>
+    <published>2026-06-15T08:00:00+08:00</published>
+    <author><name>林锐</name></author>
+    <category term="Rust"/>
+    <category term="异步编程"/>
+    <summary>Rust 2026 Edition带来了全新的异步编程语法，让async/await的使用变得更加直观和高效。</summary>
+    <content type="html"><![CDATA[<p>Rust 2026 Edition最引人注目的变化是异步编程模型的全面升级。新增的async closure语法让异步闭包的使用变得与同步闭包一样自然。</p><p>此外，编译器现在能够自动推断异步上下文，不再需要手动标注async关键字。这一改进使得Rust的异步代码量减少了约30%，同时保持了零成本抽象的核心优势。</p><p>社区反应热烈，多个大型项目已经开始迁移到新版Edition。Tokio团队也同步发布了完全兼容新语法的运行时版本。</p>]]></content>
+  </entry>
+  <entry>
+    <title>Go语言1.24发布：泛型进一步完善，编译速度提升3倍</title>
+    <link href="https://code-tao.example.com/go-1-24" rel="alternate"/>
+    <id>urn:uuid:entry-002</id>
+    <updated>2026-06-15T07:00:00+08:00</updated>
+    <published>2026-06-15T07:00:00+08:00</published>
+    <author><name>吴超</name></author>
+    <category term="Go"/>
+    <category term="编译器"/>
+    <summary>Go 1.24版本对泛型支持进行了重大更新，同时编译器性能实现了质的飞跃。</summary>
+    <content type="html"><![CDATA[<p>Go 1.24带来了多项重要更新。首先是泛型类型的类型推断得到了大幅增强，现在支持更复杂的类型约束和条件类型。</p><p>其次，全新的编译器后端使编译速度提升了3倍，大型项目的编译时间从分钟级降至秒级。这一改进得益于对SSA中间表示的全面重写。</p><p>标准库也新增了slices和maps包的泛型工具函数，以及更强大的HTTP路由支持。</p>]]></content>
+  </entry>
+  <entry>
+    <title>WebAssembly组件模型1.0正式定稿</title>
+    <link href="https://code-tao.example.com/wasm-component-model" rel="alternate"/>
+    <id>urn:uuid:entry-003</id>
+    <updated>2026-06-14T16:00:00+08:00</updated>
+    <published>2026-06-14T16:00:00+08:00</published>
+    <author><name>郑宇航</name></author>
+    <category term="WebAssembly"/>
+    <category term="W3C"/>
+    <summary>W3C正式发布WebAssembly组件模型1.0规范，跨语言模块互操作成为现实。</summary>
+    <content type="html"><![CDATA[<p>WebAssembly组件模型1.0规范的正式定稿标志着Wasm生态进入了一个新阶段。组件模型允许不同语言编写的Wasm模块之间进行类型安全的互操作。</p><p>这意味着你可以用Rust编写核心算法，用Python编写数据分析逻辑，用JavaScript编写UI交互，然后通过组件模型将它们无缝组合在一起。</p><p>目前，Wasmtime、Wasmer等主流运行时都已支持组件模型，Bytecode Alliance的WASI Preview 3也基于组件模型构建。</p>]]></content>
+  </entry>
+  <entry>
+    <title>TypeScript 6.0：类型系统迎来模式匹配能力</title>
+    <link href="https://code-tao.example.com/typescript-6" rel="alternate"/>
+    <id>urn:uuid:entry-004</id>
+    <updated>2026-06-14T10:00:00+08:00</updated>
+    <published>2026-06-14T10:00:00+08:00</published>
+    <author><name>杨瑞</name></author>
+    <category term="TypeScript"/>
+    <category term="类型系统"/>
+    <summary>TypeScript 6.0引入了模式匹配类型，让类型级编程能力达到了新的高度。</summary>
+    <content type="html"><![CDATA[<p>TypeScript 6.0最令人兴奋的新特性是模式匹配类型（Pattern Matching Types）。这一特性借鉴了Haskell和Scala的设计，允许在类型层面进行模式匹配。</p><p>配合已有的模板字面量类型和条件类型，现在可以实现非常复杂的类型级计算。例如，可以根据API响应的JSON Schema自动生成类型安全的请求函数。</p><p>此外，新增的Type Annotations in JSDoc功能让纯JavaScript项目也能享受完整的类型检查体验。</p>]]></content>
+  </entry>
+  <entry>
+    <title>微服务架构已死？单体回归趋势分析</title>
+    <link href="https://code-tao.example.com/monolith-return" rel="alternate"/>
+    <id>urn:uuid:entry-005</id>
+    <updated>2026-06-13T15:00:00+08:00</updated>
+    <published>2026-06-13T15:00:00+08:00</published>
+    <author><name>韩磊</name></author>
+    <category term="架构"/>
+    <category term="微服务"/>
+    <summary>越来越多的技术团队开始重新审视微服务架构，单体应用的回归趋势日益明显。</summary>
+    <content type="html"><![CDATA[<p>近年来，Amazon Prime Video团队公开宣布从微服务转向单体架构以降低成本90%的事件引发了业界广泛讨论。这并非个例，越来越多的团队开始反思微服务的适用场景。</p><p>分析认为，微服务架构在大型组织中仍然有价值，但对于中小团队来说，其带来的运维复杂度和通信开销往往超过了技术收益。</p><p>新兴的"模块化单体"（Modular Monolith）架构正在成为折中方案，它保持了代码的模块化边界，同时避免了分布式系统的复杂性。</p>]]></content>
+  </entry>
+  <entry>
+    <title>LLM辅助编程的最佳实践：从提示工程到代码审查</title>
+    <link href="https://code-tao.example.com/llm-coding-best-practices" rel="alternate"/>
+    <id>urn:uuid:entry-006</id>
+    <updated>2026-06-13T09:00:00+08:00</updated>
+    <published>2026-06-13T09:00:00+08:00</published>
+    <author><name>冯涛</name></author>
+    <category term="AI编程"/>
+    <category term="LLM"/>
+    <summary>随着AI编程工具的普及，如何高效利用LLM成为每个开发者的必修课。</summary>
+    <content type="html"><![CDATA[<p>在LLM编程工具普及两年后，业界已经积累了一套行之有效的最佳实践。首先是"上下文为王"原则：提供给LLM的上下文质量直接决定生成代码的质量。</p><p>其次，"分而治之"策略比"一步到位"更可靠。将复杂任务分解为多个小步骤，每步验证后再继续，可以显著提高代码正确率。</p><p>最后，AI生成的代码必须经过严格的代码审查。统计数据显示，未经审查的AI生成代码的bug率是人类编写代码的1.5倍，但经过审查后的代码质量则优于人类平均水平。</p>]]></content>
+  </entry>
+  <entry>
+    <title>Bun 2.0：全栈JavaScript运行时的成熟之路</title>
+    <link href="https://code-tao.example.com/bun-2" rel="alternate"/>
+    <id>urn:uuid:entry-007</id>
+    <updated>2026-06-12T14:00:00+08:00</updated>
+    <published>2026-06-12T14:00:00+08:00</published>
+    <author><name>许明</name></author>
+    <category term="Bun"/>
+    <category term="JavaScript运行时"/>
+    <summary>Bun 2.0在稳定性和兼容性上取得了重大进展，开始被企业级项目采用。</summary>
+    <content type="html"><![CDATA[<p>Bun 2.0的发布标志着这个年轻的JavaScript运行时开始走向成熟。新版本在Node.js兼容性方面达到了98%以上，几乎所有现有的npm包都可以直接运行。</p><p>性能方面，HTTP服务器的吞吐量比Bun 1.0提升了40%，比Node.js快3倍。内置的SQLite客户端和S3客户端也经过了大量生产环境验证。</p><p>Bun团队还引入了全新的Bun Deploy功能，支持一键将应用部署到边缘节点，部署延迟低于5秒。</p>]]></content>
+  </entry>
+  <entry>
+    <title>数据库选型指南2026：从PostgreSQL到新兴向量数据库</title>
+    <link href="https://code-tao.example.com/db-selection-guide-2026" rel="alternate"/>
+    <id>urn:uuid:entry-008</id>
+    <updated>2026-06-12T10:00:00+08:00</updated>
+    <published>2026-06-12T10:00:00+08:00</published>
+    <author><name>曹峰</name></author>
+    <category term="数据库"/>
+    <category term="架构选型"/>
+    <summary>2026年的数据库市场更加多元化，本文帮你梳理各类场景的最佳数据库选择。</summary>
+    <content type="html"><![CDATA[<p>2026年数据库市场的主要变化包括：PostgreSQL凭借pgvector扩展成为AI应用的首选关系型数据库；Milvus和Qdrant在向量数据库领域脱颖而出；SurrealDB作为多模型数据库获得了越来越多的关注。</p><p>对于大多数Web应用，PostgreSQL仍然是最佳选择。它现在原生支持向量搜索、JSON操作和全文检索，一个数据库就能满足大部分需求。</p><p>对于需要极低延迟的实时应用，DuckDB作为嵌入式分析数据库表现优异，其列式存储引擎在OLAP场景下性能超越了很多专用方案。</p>]]></content>
+  </entry>
+  <entry>
+    <title>Kubernetes已过时？平台工程的新范式</title>
+    <link href="https://code-tao.example.com/platform-engineering-paradigm" rel="alternate"/>
+    <id>urn:uuid:entry-009</id>
+    <updated>2026-06-11T16:00:00+08:00</updated>
+    <published>2026-06-11T16:00:00+08:00</published>
+    <author><name>谢峰</name></author>
+    <category term="Kubernetes"/>
+    <category term="平台工程"/>
+    <summary>平台工程正在改变开发者与基础设施交互的方式，Kubernetes正在从开发者视野中消失。</summary>
+    <content type="html"><![CDATA[<p>平台工程（Platform Engineering）的核心思想是为开发者提供自服务的内部开发者平台（IDP），让开发者无需直接接触Kubernetes的复杂性。</p><p>根据CNCF 2026年度调查报告，超过60%的组织已经建立了内部开发者平台，开发者不需要编写YAML文件就能部署应用。Backstage等开发者门户工具已经成为标准配置。</p><p>这一趋势并不意味着Kubernetes不重要了，而是它正在变成"基础设施的基础设施"——如同操作系统内核一样，普通开发者不需要了解其细节就能使用。</p>]]></content>
+  </entry>
+  <entry>
+    <title>函数式编程复兴：Haskell在企业级应用中的新机遇</title>
+    <link href="https://code-tao.example.com/haskell-enterprise-revival" rel="alternate"/>
+    <id>urn:uuid:entry-010</id>
+    <updated>2026-06-11T09:00:00+08:00</updated>
+    <published>2026-06-11T09:00:00+08:00</published>
+    <author><name>邓伟</name></author>
+    <category term="函数式编程"/>
+    <category term="Haskell"/>
+    <summary>随着AI时代对代码正确性的更高要求，函数式编程范式正在企业级应用中重新受到重视。</summary>
+    <content type="html"><![CDATA[<p>在AI时代，软件系统的正确性变得比以往更加重要。AI系统的不可预测性使得我们更需要编写确定性的、可验证的代码，而这正是函数式编程的核心优势。</p><p>多家金融科技公司开始使用Haskell编写核心交易逻辑，其强类型系统和纯函数特性显著减少了运行时错误。标准Chartered银行报告称，采用Haskell后生产环境bug减少了75%。</p><p>Haskell社区也在积极改进开发者体验，新的构建工具和IDE支持让Haskell的学习曲线不再那么陡峭。LambdaWorks等项目正在让Haskell更加平易近人。</p>]]></content>
+  </entry>
+</feed>

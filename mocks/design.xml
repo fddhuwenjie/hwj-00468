@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>设计灵感周刊</title>
+    <link>https://design-inspire.example.com</link>
+    <description>全球设计趋势、工具与灵感</description>
+    <language>zh-cn</language>
+    <item>
+      <title>2026设计趋势：空间计算界面设计的兴起</title>
+      <link>https://design-inspire.example.com/spatial-ui-trend</link>
+      <author>苏雨晴</author>
+      <category>空间计算</category>
+      <category>UI设计</category>
+      <pubDate>Mon, 15 Jun 2026 09:00:00 +0800</pubDate>
+      <description>随着空间计算设备的普及，三维界面设计正在成为设计师必须掌握的新技能。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>2026年最显著的设计趋势是从二维平面到三维空间的转变。随着Apple Vision Pro 2和Meta Quest 4等设备的普及，空间计算界面设计已成为热门话题。</p><p>与传统的平面设计不同，空间UI需要考虑深度、透视和手势交互。设计师需要理解人眼在3D空间中的焦点变化规律，以及如何利用空间层次引导用户注意力。</p><p>Apple发布的空间设计指南和Google的3D Material Design规范为设计师提供了实用的设计框架。Figma也推出了3D设计插件来支持这一趋势。</p></content:encoded>
+    </item>
+    <item>
+      <title>Figma AI设计师助手：从线框图到高保真原型只需5分钟</title>
+      <link>https://design-inspire.example.com/figma-ai-assistant</link>
+      <author>唐雅琪</author>
+      <category>Figma</category>
+      <category>AI设计</category>
+      <pubDate>Mon, 15 Jun 2026 08:00:00 +0800</pubDate>
+      <description>Figma推出内置AI设计师助手，能够根据手绘线框图自动生成完整的高保真设计稿。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>Figma在Config 2026大会上发布了AI设计师助手功能，这可能是设计工具领域近年来最大的变革。</p><p>该功能可以识别手绘线框图或文字描述，自动生成符合设计系统规范的高保真界面。设计师只需要进行微调和创意调整，设计效率提升了约5倍。</p><p>不过，资深设计师提醒，AI生成的方案往往倾向于"安全"和"平庸"的设计，真正的创意突破仍然需要人类的直觉和审美判断。</p></content:encoded>
+    </item>
+    <item>
+      <title>极简主义的终结：新装饰主义设计运动</title>
+      <link>https://design-inspire.example.com/new-decorativism</link>
+      <author>方晓红</author>
+      <category>设计趋势</category>
+      <category>装饰主义</category>
+      <pubDate>Sun, 14 Jun 2026 14:00:00 +0800</pubDate>
+      <description>持续十年的极简主义设计潮流正在退潮，新装饰主义运动正在兴起。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>在"少即是多"统治设计界十年之后，设计师们开始重新拥抱装饰性和表现力。这一趋势在品牌设计、网站设计和产品设计中都有明显体现。</p><p>新装饰主义并非简单的复古，而是在现代设计原则的基础上融入更多装饰元素、丰富色彩和手绘质感。它强调个性表达和情感共鸣，与极简主义的克制形成鲜明对比。</p><p>多个知名品牌已在今年进行了品牌焕新，从扁平化设计转向了更具表现力的视觉语言。设计师们表示，这反映了人们对"千篇一律"的极简设计的审美疲劳。</p></content:encoded>
+    </item>
+    <item>
+      <title>设计系统3.0：从组件库到设计智能</title>
+      <link>https://design-inspire.example.com/design-system-3</link>
+      <author>徐乐天</author>
+      <category>设计系统</category>
+      <category>组件库</category>
+      <pubDate>Sun, 14 Jun 2026 10:00:00 +0800</pubDate>
+      <description>设计系统正在从静态的组件库进化为具有智能推荐和自适应能力的系统。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>设计系统1.0是样式指南，2.0是组件库，而3.0则是设计智能系统。新一代设计系统能够根据上下文自动推荐最佳设计方案。</p><p>例如，当设计师在创建移动端登录页面时，系统会自动推荐经过A/B测试验证的最优布局、颜色和交互模式。它还能检测设计中的可访问性问题并自动修复。</p><p>Adobe和Figma都在构建这样的智能设计系统。未来，设计系统可能从"规范设计师的行为"转变为"增强设计师的能力"。</p></content:encoded>
+    </item>
+    <item>
+      <title>可变字体的设计应用：一个字体文件的无限可能</title>
+      <link>https://design-inspire.example.com/variable-fonts-design</link>
+      <author>江雪</author>
+      <category>字体设计</category>
+      <category>排版</category>
+      <pubDate>Sat, 13 Jun 2026 16:00:00 +0800</pubDate>
+      <description>可变字体技术正在改变网页排版的面貌，设计师需要了解如何充分利用这一技术。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>可变字体（Variable Fonts）允许在同一个字体文件中包含多种字重、宽度和样式变体。这一技术在2026年终于获得了主流浏览器的全面支持。</p><p>设计师可以通过CSS的font-variation-settings属性对字体的任意轴进行调整，创造出传统字体无法实现的细腻排版效果。例如，可以根据屏幕尺寸动态调整字重，在移动端使用稍细的字重以提高可读性。</p><p>Google Fonts和Adobe Fonts都已大幅扩展了可变字体的选择，许多知名字体家族都推出了可变版本。</p></content:encoded>
+    </item>
+    <item>
+      <title>可持续设计：数字产品的碳足迹优化</title>
+      <link>https://design-inspire.example.com/sustainable-digital-design</link>
+      <author>何磊</author>
+      <category>可持续设计</category>
+      <category>绿色设计</category>
+      <pubDate>Sat, 13 Jun 2026 11:00:00 +0800</pubDate>
+      <description>设计师开始关注数字产品的能源消耗，可持续设计原则正在成为行业标准。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>数字产品的碳足迹往往被忽视，但互联网行业占全球碳排放的约3.5%，与航空业相当。设计师可以在多个层面优化数字产品的能源效率。</p><p>关键策略包括：使用深色模式减少OLED屏幕能耗、优化图片和动画以减少数据传输、使用系统字体减少字体文件加载、以及简化页面设计减少渲染计算量。</p><p>新的工具如Website Carbon Calculator和Ecograder可以帮助设计师评估网站的碳排放。越来越多的企业将可持续设计纳入其设计标准。</p></content:encoded>
+    </item>
+    <item>
+      <title>情感化设计2.0：基于用户情绪的动态界面</title>
+      <link>https://design-inspire.example.com/emotional-design-2</link>
+      <author>沈梦瑶</author>
+      <category>情感化设计</category>
+      <category>UX研究</category>
+      <pubDate>Fri, 12 Jun 2026 15:00:00 +0800</pubDate>
+      <description>利用设备传感器和AI情绪识别，界面可以根据用户的情绪状态进行动态调整。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>情感化设计2.0不再局限于预定义的可爱动画或幽默文案，而是能够根据用户的实时情绪状态进行动态调整。</p><p>通过设备的前置摄像头、打字速度和触控力度等信号，AI可以推断用户的大致情绪状态。当检测到用户可能感到焦虑或沮丧时，界面可以自动简化操作流程、使用更温暖的配色方案、或降低动画速度。</p><p>当然，这一技术也引发了隐私方面的讨论。设计师需要在个性化和隐私保护之间找到平衡，确保用户始终拥有控制权。</p></content:encoded>
+    </item>
+    <item>
+      <title>动态品牌标识：品牌设计的实时进化</title>
+      <link>https://design-inspire.example.com/dynamic-brand-identity</link>
+      <author>梁晨</author>
+      <category>品牌设计</category>
+      <category>动态标识</category>
+      <pubDate>Fri, 12 Jun 2026 10:00:00 +0800</pubDate>
+      <description>越来越多的品牌采用动态标识系统，品牌视觉不再是固定不变的Logo，而是活的有机体。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>动态品牌标识（Dynamic Brand Identity）是近年来品牌设计领域最具革命性的趋势之一。与传统的固定Logo不同，动态品牌标识可以根据场景、时间、用户等因素进行实时变化。</p><p>例如，某运动品牌的Logo会根据当天的天气数据改变颜色和形态；某音乐品牌的标识会随着播放的音乐节奏进行视觉律动。</p><p>这种设计方法需要建立一套"生成规则"而非固定图形，设计师的角色从"绘制Logo"转变为"设计算法"。Processing和TouchDesigner成为品牌设计师的新工具。</p></content:encoded>
+    </item>
+    <item>
+      <title>无障碍设计进阶：超越合规的设计包容性</title>
+      <link>https://design-inspire.example.com/accessibility-advanced</link>
+      <author>谢思远</author>
+      <category>无障碍设计</category>
+      <category>包容性设计</category>
+      <pubDate>Thu, 11 Jun 2026 14:00:00 +0800</pubDate>
+      <description>无障碍设计不应止步于WCAG合规，真正的包容性设计需要更深入的思考和实践。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>虽然WCAG 3.0即将成为正式标准，但合规只是无障碍设计的起点而非终点。真正的包容性设计需要设计师超越检查清单，从用户的角度深入思考。</p><p>这包括：为认知障碍用户简化信息架构、为运动障碍用户提供多种输入方式、为听觉障碍用户提供视觉替代方案、以及为临时性障碍（如嘈杂环境、阳光直射）设计弹性界面。</p><p>微软的包容性设计手册和苹果的无障碍设计指南是学习这一领域的绝佳资源。记住：为边缘场景设计的方案，往往能惠及所有用户。</p></content:encoded>
+    </item>
+    <item>
+      <title>设计工具大比拼：Figma vs Sketch vs Penpot 2026</title>
+      <link>https://design-inspire.example.com/design-tools-comparison-2026</link>
+      <author>罗晓峰</author>
+      <category>设计工具</category>
+      <category>工具比较</category>
+      <pubDate>Thu, 11 Jun 2026 09:00:00 +0800</pubDate>
+      <description>2026年的设计工具格局发生了哪些变化？三款主流设计工具的全面对比评测。</description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><p>2026年设计工具的竞争格局发生了显著变化。Figma依然是市场领导者，但面临着来自开源的Penpot和焕发新生的Sketch的挑战。</p><p>Figma的优势在于其强大的协作功能和丰富的插件生态，AI助手功能的加入进一步巩固了其领先地位。Sketch则凭借对原生macOS体验的坚持和对离线工作的良好支持，保留了一批忠实用户。</p><p>Penpot作为完全开源和基于Web标准的替代方案，在过去一年中获得了爆发式增长。它的开放SVG格式和对自托管的支持，使其在对数据安全有高要求的企业中特别受欢迎。</p></content:encoded>
+    </item>
+  </channel>
+</rss>
